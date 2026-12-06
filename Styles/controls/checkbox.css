@@ -1,0 +1,63 @@
+.CheckBox {
+    display: flex;
+    width: 28px;
+    height: 28px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+
+    &.OnCard
+    {
+        z-index: 4;
+        Position: Absolute;
+        right: 8px;
+        top: 8px;
+    }
+
+    & input[type="checkbox"] {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        margin: 0;
+        cursor: pointer;
+    }
+
+    & > div[data-icon] {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        transition: opacity 0.15s ease, color 0.15s ease;
+    }
+
+    & > div[data-icon="CheckboxCheckedFilled"] {
+        z-index: 2;
+        opacity: 0;
+        color: var(--SecondaryFillColorAccent);
+    }
+
+    & > div[data-icon="CheckboxUnchecked"] {
+        z-index: 1;
+        opacity: 1;
+        color: var(--PrimaryStrokeColorBase_Controls);
+    }
+
+    &:hover > div[data-icon="CheckboxCheckedFilled"] {
+        color: var(--TertiaryFillColorAccent);
+    }
+
+    &:has(input:checked) {
+        & > div[data-icon="CheckboxCheckedFilled"] {
+            opacity: 1;
+        }
+
+        & > div[data-icon="CheckboxUnchecked"] {
+            opacity: 0;
+        }
+    }
+}

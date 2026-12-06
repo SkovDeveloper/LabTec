@@ -1,0 +1,47 @@
+Input
+{
+    Height : 30Px;
+
+    &[Type="Search"]::-webkit-search-cancel-button
+    {
+        -webkit-appearance : none;
+        appearance         : none;
+        display            : none;
+    }
+}
+
+Input, Textarea
+{
+    Padding             : 18px 12px !important;
+    Border              : 1Px Solid var(--PrimaryStrokeColorBase);
+    Border-Bottom-Color : var(--SecondaryStrokeColorBase);
+    Border-Radius       : 4Px;
+    Background-Color    : var(--PrimaryBackgroundColorBase);
+}
+
+Textarea
+{
+    Resize : None;
+}
+
+.FileDropzone
+{
+    transition : background-color 200ms var(--KoCoreEasingDecelerate_001);
+
+    &:hover
+    {
+        Background-Color : Rgb(240 240 240 / 0.7);
+    }
+
+    &:Active
+    {
+        opacity : 0.7;
+    }
+
+    &.HasFile
+    {
+        /*border-style     : solid !important;*/
+        /*border-color     : var(--PrimaryFillColorAccent) !important;*/
+        background-color : #dff6dd !important;
+    }
+}

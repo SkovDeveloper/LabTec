@@ -1,0 +1,69 @@
+
+.Badge
+{
+    Width            : Fit-Content;
+    Border-Radius    : 4Px;
+    Padding          : 4Px 12Px;
+    Background-Color : var(--SecondaryFillColorAccent);
+
+    &.BadgeRibbon
+    {
+        background : radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.45) 0%, transparent 70%),
+        linear-gradient(135deg, #156ab5 0%, #2b8be6 100%) !important;
+    }
+
+    &, & *
+    {
+        Color : White !important;
+    }
+
+    &.InDevelopment
+    {
+        position: fixed;
+        background-color : #fc9a03 !important;
+        display: flex;
+        align-items: center;
+        /*height: 36px;*/
+        gap: 16px;
+        /*position : absolute;*/
+        z-index: 100000000000000;
+        right: 0 !important;
+        bottom: 0;
+        border-radius: 4px 0 0 0;
+
+        &::before
+        {
+            /*font-size: 14px;*/
+            font-weight: 600;
+            content: 'Esta sección sigue en desarrollo';
+            color : #1a1a1a !important;
+
+        }
+    }
+
+    &.BadgeOnElement, &.BadgeOnElementStretch, &.BadgeOnElement_Right
+    {
+        Position : Absolute;
+        Z-Index  : 2;
+        Top      : 0;
+    }
+
+    &.BadgeOnElement
+    {
+        Left          : 0;
+        Border-Radius : 4Px 0;
+    }
+
+    &.BadgeOnElementStretch
+    {
+        Border-Radius : 4Px 4Px 0 0;
+        Width         : 100% !important;
+    }
+
+    &.BadgeOnElement_Right
+    {
+
+        Right         : 0 !important;
+        Border-Radius : 0 4Px;
+    }
+}

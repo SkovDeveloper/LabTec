@@ -1,0 +1,39 @@
+{
+    "Data": [
+        {
+            "DoctorName": "Ary",
+            "Password": "1",
+            "OriginLaboratory": "Laboratorios Olab"
+        },
+        {
+            "DoctorName": "Norma Monserrat Bustamante Laferte",
+            "Password": "olab2026",
+            "OriginLaboratory": "Laboratorios Olab"
+        },
+        {
+            "DoctorName": "Paul Julian Banks",
+            "Password": "simi2026",
+            "OriginLaboratory": "Farmacias Similares"
+        },
+        {
+            "DoctorName": "Andrés Calamaro Masel",
+            "Password": "falcon2026",
+            "OriginLaboratory": "Laboratorios Falcón"
+        },
+        {
+            "DoctorName": "Sam Fogarino",
+            "Password": "imss2026",
+            "OriginLaboratory": "Instituto Mexicano del Seguro Social"
+        },
+        {
+            "DoctorName": "Daniel Kessler",
+            "Password": "issste2026",
+            "OriginLaboratory": "ISSSTE"
+        },
+        {
+            "DoctorName": "Ángel Ariel Morales González",
+            "Password": "labtec2026",
+            "OriginLaboratory": "Laboratorio de referencia LabTec"
+        }
+    ]
+}

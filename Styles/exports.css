@@ -1,0 +1,557 @@
+@import url(controls/exports.css);
+@import url(layout/exports.css);
+@import url(sections/exports.css);
+
+:Root
+{
+    --DisplayPrimary                                     : 114Px;
+    --FontWeightDisplayPrimary                           : 800;
+    --DisplaySecondary                                   : 98Px;
+    --FontWeightDisplaySecondary                         : 750;
+    --DisplayTertiary                                    : 82Px;
+    --FontWeightDisplayTertiary                          : 700;
+
+    --TitlePrimary                                       : 66Px;
+    --FontWeightTitlePrimary                             : 800;
+    --TitleSecondary                                     : 54Px;
+    --FontWeightTitleSecondary                           : 750;
+    --TitleTertiary                                      : 42Px;
+    --FontWeightTitleTertiary                            : 700;
+
+    --SubtitlePrimary                                    : 30Px;
+    --FontWeightSubtitlePrimary                          : 600;
+    --SubtitleSecondary                                  : 22Px;
+    --FontWeightSubtitleSecondary                        : 550;
+
+    --BodyLargePrimary                                   : 18Px;
+    /*--BodyPrimary                                        : 16Px;*/
+    --BodyPrimary                                        : 13Px;
+    --FontWeightBodyPrimary                              : 500;
+    --LineHeightBodyPrimary                              : 1.5;
+
+    /*--CaptionPrimary                                     : 16Px;*/
+    --CaptionPrimary                                     : 12.5Px;
+    --FontWeightCaptionPrimary                           : 500;
+
+    /* Animación */
+
+    --KoCoreEasingAccelerate_001                         : Cubic-Bezier(0.9, 0.1, 1, 0.2);
+    --KoCoreEasingAccelerate_002                         : Cubic-Bezier(1, 0, 1, 1);
+    --KoCoreEasingAccelerate_003                         : Cubic-Bezier(0.8, 0, 0.78, 1);
+
+    --KoCoreEasingDecelerate_001                         : Cubic-Bezier(0.1, 0.9, 0.2, 1);
+    --KoCoreEasingDecelerate_002                         : Cubic-Bezier(0, 0, 0, 1);
+    --KoCoreEasingDecelerate_003                         : Cubic-Bezier(0.33, 0, 0.1, 1);
+
+    --KoCoreEasingPop_001                                : Cubic-Bezier(1, 0, 0, 1);
+    --KoCoreEasingPop_002                                : Cubic-Bezier(1, 0, 0, 1.4);
+    --KoCoreEasingPop_003                                : Cubic-Bezier(1, 0, 0, 1.8);
+    --KoCoreEasingPop_004                                : Cubic-Bezier(1, 0, 0, 2);
+
+    --KoComponentRouteTransitionTranslation_001          : 150Px;
+    --KoComponentRouteTransitionTranslation_001_Negative : -150Px;
+
+    --PrimaryBackgroundColorBase                         : Rgb(255 255 255 / 0.75);
+    --SecondaryBackgroundColorBase                       : #FBFBFB;
+
+    --PrimaryStrokeColorBase_Controls                    : #C8C8C8;
+    --PrimaryStrokeColorBase                             : #EBEBEB;
+    --SecondaryStrokeColorBase                           : #929292;
+    --TertiaryStrokeColorBase                            : #C3C3C3;
+    --QuaternaryStrokeColorBase                          : #e5e5e5;
+
+    --PrimaryFillColorBase                               : #1A1A1A;
+    --SecondaryFillColorBase                             : #5C5C5C;
+    --TertiaryFillColorBase                              : #a5a5a5;
+
+    --PrimaryFillColorAccent                             : #0658a0;
+    --SecondaryFillColorAccent                           : oklch(from var(--PrimaryFillColorAccent) calc(l + 0.05) c h);
+    --TertiaryFillColorAccent                            : oklch(from var(--PrimaryFillColorAccent) calc(l + 0.10) c h);
+    --QuaternaryFillColorAccent                          : oklch(from var(--PrimaryFillColorAccent) calc(l + 0.16) c h);
+}
+
+*
+{
+    Box-Sizing      : Border-Box;
+    Font-Family     : "Artifakt Element", Sans-Serif;
+    Scroll-Behavior : Smooth;
+    Position        : Relative;
+}
+
+[id]
+{
+    scroll-margin-top : 132px;
+}
+
+html
+{
+    scroll-behavior : smooth;
+}
+
+Body
+{
+    Background-Color : Var(--SecondaryBackgroundColorBase);
+}
+
+Div.MainSectionComponent
+{
+    Width          : 100%;
+    Display        : Flex;
+    Flex-Direction : Column;
+    Gap            : 96Px;
+}
+
+.ContainerWithHorizontalScroll
+{
+    Display   : Flex;
+    Position  : Relative;
+    Flex-Wrap : Nowrap;
+    Overflow  : Auto Hidden;
+
+    & > Div
+    {
+        Flex-Shrink : 0;
+    }
+}
+
+.ContainerWithStandardPadding
+{
+    Padding : 48Px;
+}
+
+.ContainerWithStandardPadding_Horizontal
+{
+    Padding : 0 48Px;
+}
+
+.ContainerWithPaddingForScrolls
+{
+    Position : Relative;
+    Padding  : 48Px 0 48Px 48Px;
+
+    &::After
+    {
+        Content    : '';
+        Position   : Absolute;
+        Top        : 0;
+        Right      : 0;
+        Width      : 200Px;
+        Height     : 100%;
+
+        Background : Linear-Gradient(
+                -90Deg,
+                Var(--SecondaryBackgroundColorBase) 10%,
+                Rgba(255, 255, 255, 0) 100%
+        );
+    }
+}
+
+.ContainerWithPaddingForScrollsWithoutAfter
+{
+    Position : Relative;
+    Padding  : 48Px 0 48Px 48Px;
+}
+
+.Prices
+{
+    P
+    {
+        /*background-color: crimson;*/
+        min-width  : 72px;
+        text-align : right;
+    }
+}
+
+.Width100
+{
+    width : 100px;
+}
+
+.DismissDialogButton
+{
+    width    : 44px;
+    position : absolute;
+    right    : 20px;
+    top      : 20px;
+}
+
+.IconOrderGhost
+{
+    width : 50px;
+}
+
+.VerticalScroll
+{
+    /*background-color: crimson;*/
+    max-height      : 200px;
+    overflow-y      : scroll;
+    scroll-behavior : smooth;
+    overflow-x      : hidden;
+
+    & > Div
+    {
+        /*margin: 0  36px;*/
+    }
+}
+
+
+.ListHeader, .ListItem
+{
+    /*padding : 0 48px;*/
+    /*margin  : 0 4px;*/
+
+}
+
+.ListItem
+{
+    border-radius : 8px;
+    padding       : 10px 12px;
+
+
+    &:Hover
+    {
+        Background-Color : Rgb(245 245 245 / 0.7);
+    }
+
+    &:Active
+    {
+        Opacity : 0.7;
+    }
+}
+
+.Width200
+{
+    width : 200px !important;
+}
+
+.InfoBar
+{
+    padding          : 24px;
+    background-color : #fafafa;
+    Border           : 1Px Solid var(--PrimaryStrokeColorBase);
+    border-radius    : 4px;
+
+    &.InfoBarSuccess
+    {
+        background-color: #dff6dd !important;
+    }
+
+    &.InfoBarError
+    {
+        background-color : #fde7e9 !important;
+    }
+}
+
+/*dialog
+{
+    inset            : 0;
+    margin           : auto;
+    position         : fixed;
+
+    z-index          : 200;
+    padding          : 0;
+    width            : 500px !important;
+    max-width        : calc(100vw - 32px);
+    max-height       : calc(100vh - 64px);
+
+    background-color : #ffffff;
+    border-radius    : 8px;
+    box-shadow       : 0 16px 36px rgba(0, 0, 0, 0.16);
+    Border           : 1Px Solid var(--PrimaryStrokeColorBase);
+
+    overflow         : hidden;
+    outline          : none;
+
+    animation        : modal-fade-in 300ms var(--KoCoreEasingDecelerate_003);
+
+    & > .CardItem
+    {
+        backdrop-filter  : none;
+        border           : none;
+        background-color : transparent !important;
+    }
+
+    &::backdrop
+    {
+        background-color : rgba(0, 0, 0, 0.35);
+        animation        : backdrop-fade-in 300ms var(--KoCoreEasingDecelerate_001);
+
+    }
+}*/
+
+/* Curvas estándar Fluent UI y valores de animación */
+:root
+{
+    --fluent-easing-decelerate : var(--KoCoreEasingDecelerate_001);
+    --fluent-easing-accelerate : var(--KoCoreEasingDecelerate_001);
+}
+
+@keyframes DialogDrillInNew
+{
+    from
+    {
+        transform : scale(0.96);
+        opacity   : 0;
+    }
+    to
+    {
+        transform : scale(1);
+        opacity   : 1;
+    }
+}
+
+@keyframes DialogDrillInOld
+{
+    from
+    {
+        transform : scale(1);
+        opacity   : 1;
+    }
+    to
+    {
+        transform : scale(1.06);
+        opacity   : 0;
+    }
+}
+
+dialog
+{
+    inset            : 0;
+    margin           : auto;
+    position         : fixed;
+    z-index          : 200;
+    padding          : 0;
+
+    &:not(.CertificationDialog, .CartDialog, .LocationDialog)
+    {
+        width      : 500px !important;
+        max-width  : calc(100vw - 32px);
+        max-height : calc(100vh - 64px);
+    }
+
+    background-color : #ffffff;
+    border-radius    : 8px;
+    box-shadow       : 0 16px 36px rgba(0, 0, 0, 0.16);
+    border           : 1px solid rgba(0, 0, 0, 0.08);
+
+    overflow         : hidden;
+    outline          : none;
+
+    opacity          : 0;
+    transform        : scale(1.06);
+    transition       : opacity 200ms var(--fluent-easing-accelerate),
+    transform 100ms var(--fluent-easing-accelerate),
+    display 200ms allow-discrete,
+    overlay 200ms allow-discrete;
+}
+
+dialog > .CardItem
+{
+    backdrop-filter  : none;
+    border           : none;
+    background-color : transparent !important;
+}
+
+dialog::backdrop
+{
+    background-color        : rgba(0, 0, 0, 0);
+    backdrop-filter         : blur(0px);
+    -webkit-backdrop-filter : blur(0px);
+    transition              : background-color 200ms var(--fluent-easing-accelerate),
+    backdrop-filter 200ms var(--fluent-easing-accelerate),
+    display 200ms allow-discrete,
+    overlay 200ms allow-discrete;
+}
+
+dialog[open]
+{
+    opacity    : 1;
+    transform  : scale(1);
+    transition : opacity 300ms var(--fluent-easing-decelerate),
+    transform 300ms var(--fluent-easing-decelerate),
+    display 300ms allow-discrete,
+    overlay 300ms allow-discrete;
+}
+
+dialog[open]::backdrop
+{
+    background-color        : rgb(203 203 203 / 0.56);
+    backdrop-filter         : blur(8px);
+    -webkit-backdrop-filter : blur(8px);
+    transition              : background-color 300ms var(--fluent-easing-decelerate),
+    backdrop-filter 300ms var(--fluent-easing-decelerate);
+}
+
+@starting-style
+{
+    dialog[open]
+    {
+        opacity   : 0;
+        transform : scale(1.06);
+    }
+
+    dialog[open]::backdrop
+    {
+        background-color        : rgba(0, 0, 0, 0);
+        backdrop-filter         : blur(0px);
+        -webkit-backdrop-filter : blur(0px);
+    }
+}
+
+@keyframes modal-fade-in
+{
+    0%
+    {
+        opacity   : 0;
+        transform : scale(1.02);
+    }
+
+    40%
+    {
+        opacity : 1;
+    }
+    100%
+    {
+        transform : scale(1);
+    }
+}
+
+@keyframes backdrop-fade-in
+{
+    from
+    {
+        opacity : 0;
+    }
+    to
+    {
+        opacity : 1;
+    }
+}
+
+#OrderNextButton, #OrderActionButton
+{
+    background-color : #246612 !important;
+
+    &, & *
+    {
+        color : white !important;
+    }
+}
+
+.SlideFromRight
+{
+    Animation : SlideRTL 350ms var(--KoCoreEasingDecelerate_001) Forwards;
+}
+
+.SlideFromLeft
+{
+    Animation : SlideLTR 350ms var(--KoCoreEasingDecelerate_001) Forwards;
+}
+
+@Keyframes SlideRTL
+{
+    From
+    {
+        Opacity   : 0;
+        Transform : TranslateX(150Px);
+    }
+    To
+    {
+        Opacity   : 1;
+        Transform : TranslateX(0);
+    }
+}
+
+@Keyframes SlideLTR
+{
+    From
+    {
+        Opacity   : 0;
+        Transform : TranslateX(-150Px);
+    }
+    To
+    {
+        Opacity   : 1;
+        Transform : TranslateX(0);
+    }
+}
+
+.CertificationDialog
+{
+    & > Div:last-child
+    {
+        display         : flex;
+        justify-content : center;
+    }
+
+    Button
+    {
+        background-color : rgb(251 251 251 / 0.7) !important;
+        margin           : 5px;
+        z-index          : 10;
+        position         : absolute;
+        justify-self     : right;
+        right            : 0 !important;
+    }
+
+    .ImageContainer
+    {
+        display         : flex;
+        align-items     : center;
+        justify-content : center;
+        height          : 100%;
+    }
+
+    Img
+    {
+        border-radius : 8px;
+    }
+
+    &.ImageHorizontal
+    {
+        Img
+        {
+            height : 70vh !important;
+        }
+    }
+
+    &.ImageVertical
+    {
+        Img
+        {
+            height : 80vh !important;
+        }
+    }
+}
+
+Dialog.LocationDialog
+{
+    Width : 800px !important;
+
+    .VerticalScroll
+    {
+        Max-Height : 500px !important;
+    }
+
+    .ContainerWithStandardPadding:has(iframe)
+    {
+        Padding : 0 48px 48px 48px;
+    }
+
+    .DialogContent
+    {
+        display               : Grid;
+        grid-template-columns : 1fr 1fr;
+        gap                   : 48px;
+
+        & > *
+        {
+            width : 100%;
+        }
+    }
+}
+
+Iframe
+{
+    background-color : #f2f2f2;
+}

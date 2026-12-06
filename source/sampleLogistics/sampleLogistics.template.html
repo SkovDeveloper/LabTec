@@ -1,0 +1,234 @@
+<!DOCTYPE Html>
+<Html Lang="es">
+<Head>
+    <Meta Charset="UTF-8">
+    <Meta Name="viewport" Content="Width=Device-Width, Initial-Scale=1">
+    <Title>LabTec - Logística, Embalaje y Trámites de Muestras</Title>
+
+    <Link Rel="icon" Href="/assets/images/LabTecLogo.png">
+    <Link Rel="stylesheet" Href="/source/sampleLogistics/sampleLogistics.template.css">
+</Head>
+<Body>
+
+<Main Class="RouteTransitionLeft Layout_OrientationVertical Layout_Spacing480">
+
+    <Div Class="HeroSection Layout_OrientationHorizontal Layout_VerticalItemsAlignment_Center">
+        <Div Class="Layout_OrientationVertical Layout_Spacing960">
+            <Div Class="Layout_OrientationVertical Layout_Spacing280">
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">Logística y Aseguramiento Pre-analítico ·
+                    Instrucción P650 (UN3373)</P>
+                <H4>Embalaje, criterios de aceptación y gestión de muestras</H4>
+
+                <P Class="PrimaryBodyText SecondaryTextFillColor">
+                    Garantiza que tus especímenes lleguen íntegros a nuestro laboratorio central. Consulta el sistema de
+                    triple embalaje para muestras foráneas, la cadena de frío por tipo de fluido, la dotación de insumos
+                    sin costo y gestiona en línea adiciones, cancelaciones o devoluciones de laminillas y bloques.
+                </P>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal ElementWithScrollBarHidden Layout_Spacing160">
+                <A Href="#TripleEmbalajeSection"
+                   Class="Layout_OrientationVertical Layout_Spacing160 CardItem CardWithAccent">
+                    <Div Data-Icon="Box" Data-Icon-Size="Big"></Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <P Class="SemiboldTextWeight PrimaryBodyLarge">Triple embalaje y cadena de frío</P>
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Norma OMS UN3373, emplayado de gradillas, sellado de frascos y temperaturas de transporte.
+                        </P>
+                    </Div>
+                    <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End" Data-Icon="Open"
+                         Data-Icon-Size="Default"></Div>
+                </A>
+
+                <A Href="#InsumosAlmacenSection" Class="Layout_OrientationVertical Layout_Spacing160 CardItem">
+                    <Div Data-Icon="ClipboardTaskAdd" Data-Icon-Size="Big"></Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <P Class="SemiboldTextWeight PrimaryBodyLarge">Materiales e insumos</P>
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Insumos gratuitos en comodato (3 a 5 días), materiales en venta y solicitud a almacén en
+                            24-48 h.
+                        </P>
+                    </Div>
+                    <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End" Data-Icon="Open"
+                         Data-Icon-Size="Default"></Div>
+                </A>
+
+                <A Href="#TramitesMuestrasSection" Class="Layout_OrientationVertical Layout_Spacing160 CardItem">
+                    <Div Data-Icon="ArrowSort" Data-Icon-Size="Big"></Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <P Class="SemiboldTextWeight PrimaryBodyLarge">Cancelaciones, anexos y devoluciones</P>
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Genera solicitudes de estudio adicional, cancelación o devolución de bloques de patología.
+                        </P>
+                    </Div>
+                    <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End" Data-Icon="Open"
+                         Data-Icon-Size="Default"></Div>
+                </A>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Id="TripleEmbalajeSection" Class="ContainerWithStandardPadding Layout_OrientationVertical Layout_Spacing320">
+        <Div Class="Layout_OrientationVertical Layout_Spacing080">
+            <H4>Sistema de triple embalaje (OMS UN3373 · Categoría B)</H4>
+            <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                Obligatorio para laboratorios foráneos y rutas de recolección: protege la integridad del espécimen y la
+                bioseguridad del personal.
+            </P>
+        </Div>
+
+        <Div Id="PackagingStepsContainer" Class="PackagingGrid"></Div>
+
+        <Div Class="Layout_OrientationHorizontal Layout_Spacing240 PackagingTwoColumns">
+            <Div Class="CardItem Layout_OrientationVertical Layout_Spacing160" Style="flex: 1;">
+                <H5>Temperaturas de preservación en traslado</H5>
+                <Div Id="TemperatureTableContainer" Class="Layout_OrientationVertical Layout_Spacing080"></Div>
+            </Div>
+
+            <Div Class="InfoBar InfoBarError Layout_OrientationVertical Layout_Spacing160" Style="flex: 1;">
+                <H5>Causas generales de rechazo en recepción</H5>
+                <P Class="PrimaryCaptionText">
+                    Al ingresar al laboratorio, el recepcionista mide la temperatura con termómetro interno y coteja
+                    individualmente cada tubo contra la requisición:
+                </P>
+                <Div Class="Layout_OrientationVertical Layout_Spacing080">
+                    <P Class="PrimaryCaptionText SemiboldTextWeight">• Muestras hemolizadas, lipémicas o ictéricas según
+                        la prueba.</P>
+                    <P Class="PrimaryCaptionText SemiboldTextWeight">• Muestras coaguladas en tubos con anticoagulante
+                        (EDTA, Citrato, Heparina).</P>
+                    <P Class="PrimaryCaptionText SemiboldTextWeight">• Muestras con derrame externo o contaminación
+                        visible.</P>
+                    <P Class="PrimaryCaptionText SemiboldTextWeight">• Tubos o frascos sin rotular o cuyos datos no
+                        coincidan con la requisición.</P>
+                    <P Class="PrimaryCaptionText SemiboldTextWeight">• Volumen insuficiente o contenedor inadecuado para
+                        el análisis solicitado.</P>
+                </Div>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Id="InsumosAlmacenSection"
+         Class="HeroSection ContainerWithStandardPadding Layout_OrientationVertical Layout_Spacing320">
+        <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+            <Div Class="Layout_OrientationVertical Layout_Spacing080">
+                <H4>Dotación de materiales y solicitud a almacén</H4>
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                    Tiempo de entrega de insumos: 24 a 48 horas hábiles previa confirmación de inventario
+                    (almacen@labtec.com.mx · WhatsApp 55 4004 9569).
+                </P>
+            </Div>
+        </Div>
+
+        <Div Class="Layout_OrientationHorizontal Layout_Spacing240 PackagingTwoColumns">
+            <Div Class="CardItem Layout_OrientationVertical Layout_Spacing160" Style="flex: 1;">
+                <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                    <H5>Materiales proporcionados sin costo</H5>
+                    <Span Class="Badge PrimaryCaptionText PrimaryTextFillColorAccent">En comodato / Gratuitos</Span>
+                </Div>
+                <Div Id="FreeMaterialsList" Class="Layout_OrientationVertical Layout_Spacing080"></Div>
+            </Div>
+
+            <Div Class="CardItem Layout_OrientationVertical Layout_Spacing160" Style="flex: 1;">
+                <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                    <H5>Materiales e insumos en venta</H5>
+                    <Span Class="Badge PrimaryCaptionText SecondaryTextFillColor">Sujeto a disponibilidad</Span>
+                </Div>
+                <Div Id="SaleMaterialsList" Class="Layout_OrientationVertical Layout_Spacing080"></Div>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Id="RequisicionFormatosSection"
+         Class="ContainerWithStandardPadding Layout_OrientationVertical Layout_Spacing320">
+        <Div Class="Layout_OrientationVertical Layout_Spacing080">
+            <H4>Llenado de requisición y formatos clínicos obligatorios</H4>
+            <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                La solicitud de estudios debe llenarse a máquina o con letra de molde legible sin omitir ningún campo.
+                Los espacios sombreados inferiores son de uso exclusivo de LabTec.
+            </P>
+        </Div>
+
+        <Div Id="ClinicalFormsGrid" Class="PackagingGrid"></Div>
+    </Div>
+
+    <Div Id="TramitesMuestrasSection" Class="ContainerWithStandardPadding Layout_OrientationVertical Layout_Spacing320">
+        <Div Class="CardItem Layout_OrientationVertical Layout_Spacing240 ContainerWithStandardPadding">
+            <Div Class="Layout_OrientationVertical Layout_Spacing080">
+                <H4>Gestión en línea: Cancelaciones, Adiciones (Anexos) y Devoluciones</H4>
+                <P Class="PrimaryBodyText SecondaryTextFillColor">
+                    Genera tu solicitud oficial para muestras ya enviadas al laboratorio. Recuerda que si una muestra ya
+                    entró a proceso analítico no podrá ser cancelada. En devolución de bloques y laminillas de
+                    Patología, el tiempo de entrega es de 4 días hábiles posteriores a la solicitud.
+                </P>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_Spacing160 PackagingTwoColumns">
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Class="PrimaryBodyText SemiboldTextWeight">Tipo de trámite</P>
+                    <Select Id="RequestTypeSelect" Class="PrimaryBodyText FormInputControl">
+                        <Option Value="ADICION">Adición de estudio a muestra enviada (SOLICITUD DE ANEXO DE ESTUDIOS)
+                        </Option>
+                        <Option Value="CANCELACION">Cancelación de estudio (CANCELACIÓN DE ESTUDIO)</Option>
+                        <Option Value="DEVOLUCION_MUESTRA">Devolución de muestra biológica (SOLICITUD DE DEVOLUCIÓN DE
+                            MUESTRA)
+                        </Option>
+                        <Option Value="DEVOLUCION_PATOLOGIA">Devolución de laminillas y bloques de Patología (SOLICITUD
+                            DE LÁMINAS Y BLOQUES)
+                        </Option>
+                    </Select>
+                </Div>
+
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Class="PrimaryBodyText SemiboldTextWeight">Nombre y Clave de Cliente / Laboratorio</P>
+                    <Input Id="ReqClientKeyInput" Type="text" Class="PrimaryBodyText"
+                           Placeholder="Ej. Laboratorios Olab · Clave 55" Autocomplete="off"/>
+                </Div>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_Spacing160 PackagingTwoColumns">
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Class="PrimaryBodyText SemiboldTextWeight">Nombre completo del paciente</P>
+                    <Input Id="ReqPatientNameInput" Type="text" Class="PrimaryBodyText"
+                           Placeholder="Ej. Armando Clavel Rodríguez" Autocomplete="off"/>
+                </Div>
+
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Class="PrimaryBodyText SemiboldTextWeight">Fecha de envío de la muestra</P>
+                    <Input Id="ReqSentDateInput" Type="date" Class="PrimaryBodyText"/>
+                </Div>
+
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Class="PrimaryBodyText SemiboldTextWeight">Persona que solicita y autoriza</P>
+                    <Input Id="ReqAuthorizerInput" Type="text" Class="PrimaryBodyText"
+                           Placeholder="Ej. Q.F.B. Alejandro Pérez" Autocomplete="off"/>
+                </Div>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_Spacing160 PackagingTwoColumns">
+                <Div Class="Layout_OrientationVertical Layout_Spacing080" Style="flex: 1;">
+                    <P Id="ReqDynamicFieldLabel" Class="PrimaryBodyText SemiboldTextWeight">Estudio y clave a anexar</P>
+                    <Input Id="ReqDynamicFieldInput" Type="text" Class="PrimaryBodyText"
+                           Placeholder="Ej. Perfil Tiroideo Básico · Clave 3099" Autocomplete="off"/>
+                </Div>
+            </Div>
+
+            <Div Id="RequestFormFeedback" Hidden></Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                    Destinatario automático: <Span Id="ReqTargetEmailSpan" Class="SemiboldTextWeight">dcelabtec@gmail.com</Span>
+                    · Tel. (55) 8987 0650
+                </P>
+
+                <Button Id="SubmitSampleRequestButton" Class="Button Width200" Type="Button">
+                    <P Class="PrimaryBodyText">Generar solicitud</P>
+                </Button>
+            </Div>
+        </Div>
+    </Div>
+</Main>
+
+<Script Src="./sampleLogistics.template.js" Type="module"></Script>
+<Script Src="/Utils/interfaceLoader.util.js" Type="module"></Script>
+</Body>
+</Html>

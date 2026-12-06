@@ -1,0 +1,122 @@
+*:not(Span, Dialog)
+{
+    Color     : var(--PrimaryFillColorBase);
+    Fill      : var(--PrimaryFillColorBase);
+    Font-Size : var(--CaptionPrimary);
+
+    Margin    : 0;
+    Padding   : 0;
+
+    &::Selection
+    {
+        Background-Color : rgb(225 225 225 / 0.48);
+    }
+}
+
+.PrimaryDisplayText
+{
+    Font-Size   : Var(--DisplayPrimary);
+    Font-Weight : Var(--FontWeightDisplayPrimary);
+}
+
+.SecondaryDisplayText
+{
+    Font-Size   : Var(--DisplaySecondary);
+    Font-Weight : Var(--FontWeightDisplaySecondary);
+}
+
+.TertiaryDisplayText
+{
+    Font-Size   : Var(--DisplayTertiary);
+    Font-Weight : Var(--FontWeightDisplayTertiary);
+}
+
+H1
+{
+    Font-Size   : Var(--TitlePrimary);
+    Font-Weight : Var(--FontWeightTitlePrimary);
+}
+
+H2
+{
+    Font-Size   : Var(--TitleSecondary);
+    Font-Weight : Var(--FontWeightTitleSecondary);
+}
+
+H3
+{
+    Font-Size   : Var(--TitleTertiary);
+    Font-Weight : Var(--FontWeightTitleTertiary);
+}
+
+H4
+{
+    Font-Size   : Var(--SubtitlePrimary);
+    Font-Weight : Var(--FontWeightSubtitlePrimary);
+}
+
+H5
+{
+    Font-Size   : Var(--SubtitleSecondary);
+    Font-Weight : Var(--FontWeightSubtitlePrimary);
+}
+
+H6
+{
+    Font-Size   : 18px;
+    Font-Weight : 450;
+}
+
+.PrimaryBodyLarge
+{
+    Font-Size   : Var(--BodyLargePrimary);
+    Font-Weight : Var(--FontWeightBodyPrimary);
+}
+
+.PrimaryBodyText
+{
+    Font-Size   : Var(--BodyPrimary);
+    Font-Weight : Var(--FontWeightBodyPrimary);
+    Line-Height : Var(--LineHeightBodyPrimary);
+}
+
+.PrimaryCaptionText
+{
+    Line-Height : 1.4;
+    Font-Size   : Var(--CaptionPrimary);
+    Font-Weight : Var(--FontWeightCaptionPrimary);
+}
+
+
+.SecondaryTextFillColor
+{
+    Color : var(--SecondaryFillColorBase);
+}
+
+.TertiaryTextFillColor
+{
+    Color : var(--TertiaryFillColorBase);
+}
+
+.StrikethroughText
+{
+    text-decoration: line-through;
+}
+
+.PrimaryTextFillColorAccent
+{
+    Color : var(--PrimaryFillColorAccent);
+}
+
+.SemiboldTextWeight
+{
+    Font-Weight : 600;
+}
+
+.EllipsisIn1Line
+{
+    Width         : 100%;
+    White-Space   : Nowrap;
+    Overflow      : Hidden;
+    Text-Overflow : Ellipsis;
+}

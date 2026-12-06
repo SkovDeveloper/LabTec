@@ -1,0 +1,15 @@
+A
+{
+    Transition      : Color 300ms Ease-In-Out;
+    Text-Decoration : None;
+
+    &:Hover
+    {
+        Color : var(--PrimaryFillColorBase);
+    }
+
+    &:Active
+    {
+        Opacity : 0.7;
+    }
+}

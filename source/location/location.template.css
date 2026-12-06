@@ -1,0 +1,28 @@
+@import url(/Styles/exports.css);
+
+Main
+{
+    & > Div:Nth-Child(1)
+    {
+        Height     : 700px;
+        Background : Url(/assets/images/locationImage1.png) Center / 100% Auto No-Repeat;
+
+        & > Div
+        {
+            Max-Width : 640px;
+        }
+    }
+}
+
+#BranchesGrid
+{
+    Display               : Grid;
+    Grid-Template-Columns : Repeat(Auto-Fill, Minmax(320px, 1fr));
+    Gap                   : 16px;
+
+    & > .CardItem
+    {
+        Cursor          : Pointer;
+        Justify-Content : Space-Between;
+    }
+}

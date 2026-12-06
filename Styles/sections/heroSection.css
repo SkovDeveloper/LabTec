@@ -1,0 +1,63 @@
+
+.HeroSection_AboutUsStart
+{
+    Background : Url('../../assets/images/heroImage0.png') Center / 100% Auto No-Repeat;
+}
+
+.HeroSection
+{
+    Width    : 100%;
+    Height   : Auto;
+    Position : Relative;
+    Box-Sizing : Border-Box;
+    Padding  : 96Px 48Px;
+
+    &::Before, &::After
+    {
+        Content    : '';
+        Position   : Absolute;
+        Z-Index    : 0;
+        Width      : 100%;
+        Height     : 200Px;
+        Left       : 0;
+        Background : Linear-Gradient(
+                180Deg,
+                Rgb(251 251 251) 0%,
+                Rgba(255, 255, 255, 0) 80%
+        );
+    }
+
+    &::Before
+    {
+        Top : 0;
+    }
+
+    &::After
+    {
+        Bottom    : 0;
+        Transform : RotateZ(180Deg);
+    }
+
+    & > Div
+    {
+        Width : 800Px;
+        Gap   : 56Px;
+        Z-Index : 5;
+
+        & > Div:last-child
+        {
+            Overflow-X : Auto;
+            Flex-Wrap  : Nowrap;
+
+            & .PrimaryCaptionText
+            {
+                Height : 56Px;
+            }
+
+            & > Div, & > A
+            {
+                Width : 350Px;
+            }
+        }
+    }
+}

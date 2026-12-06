@@ -1,0 +1,227 @@
+.CardItem, .CardBorder
+{
+    Border        : 1Px Solid var(--PrimaryStrokeColorBase);
+    Border-Radius : 8Px;
+
+}
+
+.CardItem
+{
+    Position         : Relative;
+    Cursor           : Default;
+    Backdrop-Filter  : Blur(20Px);
+    Background-Color : var(--PrimaryBackgroundColorBase);
+    Padding          : 36Px;
+
+    &.BottomCard
+    {
+        /*border-bottom:  1Px Solid var(--PrimaryStrokeColorBase) !important;*/
+    }
+
+    Transition       : Border-Color 300Ms Ease,
+    Background 300Ms Ease,
+    Opacity 300Ms Ease;
+
+    &.CardWithAccent
+    {
+        Background-Color : var(--TertiaryFillColorAccent) !important;
+
+        &, & *
+        {
+            Color : White !important;
+        }
+    }
+
+    &:not(.CardItemHeader, .CardItemContent)
+    {
+        &:Hover
+        {
+            Background-Color : Rgb(245 245 245 / 0.7);
+        }
+
+        &:Active
+        {
+            Opacity : 0.7;
+        }
+    }
+
+    &.CardItemHeader
+    {
+        Border-Radius : 8Px 8Px 0 0;
+    }
+
+    &.CardItemContent, &.CardItemFooter
+    {
+        Padding    : 24Px 36Px;
+        Border-Top : None;
+    }
+
+    &.CardItemContent
+    {
+        Border-Radius : 0;
+    }
+
+    &.CardItemContent.CardItemContentWithScroll
+    {
+        Padding : 24Px 0;
+    }
+
+    &.CardItemFooter
+    {
+        Border-Radius : 0 0 8Px 8Px;
+    }
+
+    &.CardItemWithImage
+    {
+        Padding     : 0;
+        Flex-Shrink : 0;
+        Overflow    : Hidden;
+
+        & > Div:first-child
+        {
+            Width    : 100%;
+            Overflow : Hidden;
+
+            & > Img
+            {
+                Width         : 100%;
+                Border-Radius : 8Px 8Px 0 0;
+                Object-Fit    : Cover;
+                Transform     : Scale(1);
+            }
+        }
+
+        & > Div:last-child
+        {
+            Display        : Flex;
+            Flex-Direction : Column;
+            Gap            : 24Px;
+            Padding        : 40Px;
+        }
+
+        &:Hover Div:first-child > Img
+        {
+            Transform : Scale(1.3);
+        }
+
+        &:Active Div:first-child > Img
+        {
+            Transform : Scale(1.1);
+        }
+    }
+
+    &.ContainerWithStandardPaddingBody
+    {
+        padding : 20px 48px !important;
+    }
+
+    & > Img, &.CardItemWithImage Div:first-child > Img
+    {
+        Transition : Transform 300Ms var(--KoCoreEasingDecelerate_002);
+    }
+
+    &:Hover > Img
+    {
+        Transform : Scale(1.1);
+    }
+
+    &:Active > Img
+    {
+        Transform : Scale(1);
+    }
+
+    &.ContainerWithStandardPadding, &.CardItemContentWithScroll, &.ContainerWithStandardPaddingBody
+    {
+        &:Active
+        {
+            opacity : 1 !important;
+        }
+
+        &:hover
+        {
+            Background-Color : var(--PrimaryBackgroundColorBase);
+        }
+
+        /*background-color: magenta;*/
+        padding-bottom : 20px;
+    }
+
+    &.ContainerWithStandardPadding, &.ContainerWithStandardPaddingBody, &.CardItemContentWithScroll
+    {
+        border-bottom : none;
+    }
+
+    &.ContainerWithStandardPadding
+    {
+        /*background-color: magenta;*/
+        padding : 48px;
+    }
+}
+
+.IsCardSelected
+{
+    position : relative;
+
+    &::After
+    {
+        content       : '';
+        position      : absolute;
+        width         : calc(100% - 3px);
+        align-self    : center;
+        justify-self  : center;
+        height        : calc(100% - 3px);
+        border        : 3px solid var(--PrimaryFillColorAccent);
+        border-radius : 8px;
+
+    }
+}
+
+.InteractuableCard
+{
+    position : relative;
+
+    &:has(input:focus)
+    {
+        & > div:not(.Badge)
+        {
+            Opacity : 0.6;
+        }
+
+        &::After
+        {
+            content       : '';
+            position      : absolute;
+            width         : calc(100% - 3px);
+            align-self    : center;
+            justify-self  : center;
+            height        : calc(100% - 3px);
+            border        : 3px solid var(--PrimaryFillColorBase);
+            border-radius : 8px;
+            opacity       : 1 !important;
+            z-index       : 10;
+
+        }
+    }
+}
+
+Div:has(> .CheckBox)
+{
+    Cursor      : Pointer;
+    User-Select : None;
+    position    : relative;
+
+    & > .CardItem
+    {
+        Cursor : Pointer;
+    }
+
+    &:Hover > .CardItem
+    {
+        Background-Color : Rgb(245 245 245 / 0.7);
+    }
+
+    &:Active > .CardItem
+    {
+        Opacity : 0.7;
+    }
+}

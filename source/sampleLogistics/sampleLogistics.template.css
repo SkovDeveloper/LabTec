@@ -1,0 +1,23 @@
+@import url(/Styles/exports.css);
+
+.PackagingGrid
+{
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(280px, 1fr));
+    gap                   : 16px;
+}
+
+.PackagingTwoColumns
+{
+    display   : flex;
+    flex-wrap : wrap;
+}
+
+.FormInputControl
+{
+    height        : 40px;
+    padding       : 0 12px;
+    border-radius : 6px;
+    border        : 1px solid rgba(0, 0, 0, 0.14);
+    background    : #ffffff;
+}

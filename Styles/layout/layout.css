@@ -1,0 +1,212 @@
+.Layout_OrientationVertical
+{
+    Display        : Flex;
+    Flex-Direction : Column;
+}
+
+.Layout_OrientationHorizontal
+{
+    Display : Flex;
+}
+
+.Layout_VerticalItemsAlignment_Center
+{
+    Align-Items : Center;
+}
+
+.Layout_HorizontalItemsAlignment_Center
+{
+    Justify-Content : Center;
+}
+
+.Layout_HorizontalItemsAlignment_End
+{
+    Justify-Content : End;
+}
+
+.Layout_Spacing040
+{
+    Gap : 4px;
+}
+
+.Layout_Spacing080
+{
+    Gap : 8px;
+}
+
+.Layout_Spacing120
+{
+    Gap : 12px;
+}
+
+.Layout_Spacing160
+{
+    Gap : 16px;
+}
+
+.Layout_Spacing200
+{
+    Gap : 20px;
+}
+
+.Layout_Spacing240
+{
+    Gap : 24px;
+}
+
+.Layout_Spacing280
+{
+    Gap : 28px;
+}
+
+.Layout_Spacing320
+{
+    Gap : 32px;
+}
+
+.Layout_Spacing360
+{
+    Gap : 36px;
+}
+
+.Layout_Spacing400
+{
+    Gap : 40px;
+}
+
+.Layout_Spacing440
+{
+    Gap : 44px;
+}
+
+.Layout_Spacing480
+{
+    Gap : 48px;
+}
+
+.Layout_Spacing520
+{
+    Gap : 52px;
+}
+
+.Layout_Spacing560
+{
+    Gap : 56px;
+}
+
+.Layout_Spacing600
+{
+    Gap : 60px;
+}
+
+.Layout_Spacing640
+{
+    Gap : 64px;
+}
+
+.Layout_Spacing680
+{
+    Gap : 68px;
+}
+
+.Layout_Spacing720
+{
+    Gap : 72px;
+}
+
+.Layout_Spacing760
+{
+    Gap : 76px;
+}
+
+.Layout_Spacing800
+{
+    Gap : 80px;
+}
+
+.Layout_Spacing840
+{
+    Gap : 84px;
+}
+
+.Layout_Spacing880
+{
+    Gap : 88px;
+}
+
+.Layout_Spacing920
+{
+    Gap : 92px;
+}
+
+.Layout_Spacing960
+{
+    Gap : 96px;
+}
+
+.Layout_JustifySpaceBetween
+{
+    Justify-Content : space-between;
+}
+
+.Layout_Proportion6To4_Column
+{
+    display               : grid !important;
+    grid-template-columns : 7fr 3fr !important;
+
+    *
+    {
+        width : 100% !important;
+    }
+}
+
+.Layout_VerticalJustifySpaceBetween
+{
+    display         : flex;
+    flex-direction  : column;
+    justify-content : space-between;
+}
+
+.Layout_HorizontalAlignment
+{
+    justify-content : Center;
+}
+
+.Layout_HorizontalTextAlignment
+{
+    text-align : center;
+}
+
+.Layout_VerticalAlignment
+{
+    align-items : Center;
+}
+
+Hr
+{
+    width      : 100%;
+    height     : 1px;
+    Border     : None;
+    Border-Top : 1px Solid var(--PrimaryStrokeColorBase);
+}
+
+.IndexUpperGradients
+{
+    Z-Index : 2;
+}
+
+.Layout_HorizontalScroll
+{
+    Overflow-X : Auto;
+    Flex-Wrap  : Nowrap;
+}
+
+.ContainerWithHorizontalPadding
+{
+    padding : 0 48px;
+}
+
+.ContainerWithNoTopPadding
+{
+    padding : 0 48px 48px 48px;
+}

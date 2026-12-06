@@ -1,0 +1,311 @@
+@import url(/Styles/exports.css);
+
+Dialog.LoginDialog
+{
+    padding : 48px !important;
+
+    & > *
+    {
+        padding : 0 !important;
+    }
+
+    .ContainerWithStandardPadding
+    {
+        height : 80px;
+    }
+}
+
+Main
+{
+    Margin-Bottom : 100px;
+
+    & > Div:nth-child(1)
+    {
+        Background : url(/assets/images/heroImage0.png) Center / 100% Auto No-Repeat;
+    }
+
+    & > Div:nth-child(2)
+    {
+        Overflow-X : Clip;
+
+        & Hr:not(.FlyoutDivider)
+        {
+            Height           : 28Px;
+            Width            : 1Px !important;
+            background-color : var(--PrimaryStrokeColorBase);
+        }
+
+        & Input
+        {
+            width : 250px !important;
+        }
+
+        /*
+
+        & Div > Button:not(.FlyoutOption):not(.SubtleButton)
+        {
+            Width  : 44Px;
+            Height : 36Px;
+        }
+        */
+
+        & Div > Button:not(.FlyoutOption):not(.SubtleButton):not(#OrderActionButton):not(#OrderNextButton)
+        {
+            Width  : 44Px;
+            Height : 36Px;
+        }
+
+        & Div[Hidden],
+        & Button[Hidden]
+        {
+            Display : None !important;
+        }
+
+        & > Div:nth-child(2)
+        {
+            Display               : Grid;
+            Grid-Template-Columns : Repeat(4, MinMax(0, 1fr));
+            Align-Items           : Stretch;
+            Gap                   : 20Px;
+            Width                 : 100%;
+            Min-Width             : 0;
+        }
+
+        & Div[Hidden]
+        {
+            Display : None !important;
+        }
+    }
+}
+
+.FlyoutAnchor
+{
+    Position : Relative;
+    Display  : Inline-Flex;
+}
+
+.FlyoutMenu
+{
+    Position         : Absolute;
+    Top              : Calc(100% + 8Px);
+    Right            : 0;
+    Z-Index          : 100;
+    Min-Width        : 240Px;
+    Padding          : 6Px !important;
+    Border-Radius    : 8Px;
+    Background-Color : #FFFFFF;
+    Box-Shadow       : 0 8Px 24Px Rgba(0, 0, 0, 0.12), 0 2Px 6Px Rgba(0, 0, 0, 0.06);
+    Animation        : FlyoutFadeIn 160ms var(--KoCoreEasingDecelerate_001) Forwards;
+}
+
+.FlyoutDivider
+{
+    Width            : Calc(100% + 12Px) !important;
+    Height           : 1Px !important;
+    Margin           : 4Px -6Px;
+    Border           : None;
+    Background-Color : var(--PrimaryStrokeColorBase, #E5E5E5);
+}
+
+.FlyoutOption
+{
+    Display               : Grid !important;
+    Grid-Template-Columns : 16Px 20Px 1Fr;
+    Align-Items           : Center;
+    Gap                   : 12Px;
+    Width                 : 100% !important;
+    Height                : 36Px !important;
+    Padding               : 0 12Px !important;
+    Border-Radius         : 6Px;
+    Text-Align            : Left;
+    White-Space           : Nowrap;
+    Justify-Content       : Flex-Start !important;
+}
+
+.FlyoutDot
+{
+    Width            : 5Px;
+    Height           : 5Px;
+    Border-Radius    : 50%;
+    Background-Color : CurrentColor;
+    Justify-Self     : Center;
+    Opacity          : 0;
+    Transform        : Scale(0.5);
+    Transition       : Opacity 120ms Ease, Transform 120ms Ease;
+}
+
+.FlyoutOption.IsSelected .FlyoutDot
+{
+    Opacity   : 1;
+    Transform : Scale(1);
+}
+
+@Keyframes FlyoutFadeIn
+{
+    From
+    {
+        Opacity   : 0;
+        Transform : TranslateY(-6Px);
+    }
+    To
+    {
+        Opacity   : 1;
+        Transform : TranslateY(0);
+    }
+}
+
+Dialog
+{
+    &.CartDialog[open]
+    {
+        width          : 900px !important;
+        display        : flex;
+        flex-direction : column;
+
+        & > Div:first-child
+        {
+            padding       : 48px !important;
+            border-radius : 0;
+        }
+
+        .DialogContent
+        {
+            padding               : 0 0 48px 48px !important;
+            display               : grid;
+            grid-template-columns : 3.6fr 6.4fr;
+            align-items           : start;
+            gap                   : 48px;
+
+            .VerticalScroll
+            {
+                max-height      : 250px;
+                height          : auto !important;
+                display         : flex;
+                flex-direction  : column;
+                justify-content : flex-start;
+                gap             : 0;
+            }
+
+            & > Div:first-child
+            {
+                height          : 250px;
+                justify-content : space-between;
+            }
+        }
+
+        .ListItem
+        {
+            --ItemSize    : 36px;
+
+            position      : relative;
+            cursor        : default !important;
+            margin        : 0 48px 0 0;
+            padding       : 12px 16px 12px 12px;
+            border-radius : 4px !important;
+            flex          : 0 0 auto;
+
+            p:nth-child(2)
+            {
+                transition : transform 300ms var(--KoCoreEasingDecelerate_001);
+            }
+
+            button
+            {
+                height           : 100%;
+                width            : 44px;
+                position         : absolute;
+                left             : 0 !important;
+                opacity          : 0;
+                z-index          : -1000;
+                pointer-events   : none;
+
+
+                background-color : #fde7e9 !important;
+
+                *
+                {
+                    color : #c42b1c !important;
+                }
+            }
+
+            &:hover
+            {
+                /*background-color : magenta !important;*/
+                padding : 12px 16px 12px 0 !important;
+
+                button
+                {
+                    pointer-events : all;
+                    opacity        : 1;
+                    z-index        : 10;
+                    display        : flex;
+
+                    &:hover
+                    {
+                        background-color : #fde7e9 !important;
+
+                        *
+                        {
+                            color : #c42b1c !important;
+                        }
+                    }
+                }
+
+                p:nth-child(2)
+                {
+                    transform : translateX(60px);
+                }
+            }
+        }
+    }
+
+    &.PatientDialog
+    {
+        .Layout_Proportion6To4_Column
+        {
+            align-items : end;
+        }
+
+        Button.SecondaryButton
+        {
+            Height  : 30Px;
+            Padding : 18px 12px !important;
+        }
+    }
+
+    &.PaymentDialog
+    {
+        .Information
+        {
+            background-color : transparent;
+            border           : none;
+            padding          : 0;
+        }
+
+        & .Inputs
+        {
+            display               : grid !important;
+            grid-template-columns : 7fr 3fr !important;
+
+            & Input
+            {
+                width : 100%;
+            }
+        }
+
+        .ActionButtons
+        {
+            display               : grid !important;
+            grid-template-columns : 1fr 1fr !important;
+            gap                   : 16px;
+
+            Button
+            {
+
+                padding : 16px !important;
+                height  : 36px !important;
+                width   : 100%;
+            }
+        }
+    }
+}

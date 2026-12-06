@@ -1,0 +1,71 @@
+
+Header
+{
+    Position         : Sticky;
+    Top              : 0;
+    Z-Index          : 100;
+    Width            : 100%;
+    Padding          : 16Px 48Px;
+    Backdrop-Filter  : Blur(70Px);
+    Background-Color : Rgba(251, 251, 251, 0.8);
+
+    & > A
+    {
+        Display     : Flex;
+        Align-Items : Center;
+        Gap         : 20Px;
+
+        & > Img
+        {
+            /*--LogoSize : 48Px;*/
+            --LogoSize : 40Px;
+
+            Width      : Var(--LogoSize);
+            Height     : Var(--LogoSize);
+        }
+    }
+
+    /* background-color : #005ba0;
+
+     Img
+     {
+         filter : brightness(0) invert(1) !important;
+     }
+
+     p
+     {
+         font-weight : 600 !important;
+         !*background-color: magenta;*!
+
+         & span
+         {
+             !*margin-left: 30px;*!
+             font-weight : 400 !important;
+         }
+     }
+
+     & P, & H1, & H2, & H3, & H4, & H5, & H6, & A, Span
+     {
+         font-size : 18Px !important;
+         color     : #FBFBFB !important;
+     }*/
+}
+
+
+Main
+{
+
+/*    & > Div:Last-Child
+    {
+        justify-content  : center;
+        gap              : 0px !important;
+        Padding          : 0;
+        Height           : 400Px !Important;
+        Align-Items      : Center;
+
+        Img
+        {
+            Height : 72Px;
+        }
+    }*/
+}

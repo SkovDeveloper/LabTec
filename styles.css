@@ -1,0 +1,277 @@
+@import url(/Styles/exports.css);
+
+Main
+{
+    & > Div:Nth-Child(1)
+    {
+        Background : Url(/assets/images/heroImage0.png) Center / 100% Auto No-Repeat;
+    }
+
+    & > Div:Nth-Child(2)
+    {
+        & > Div .InteractuableCard
+        {
+            Width : 372Px !Important;
+        }
+
+        & > Div:Last-Child A H4
+        {
+            Transition : Transform 300Ms Var(--KoCoreEasingDecelerate_001),
+            Color 300Ms Var(--KoCoreEasingDecelerate_001);
+
+            &:Hover
+            {
+                Transform : TranslateX(24Px);
+                Color     : #5C5C5C;
+            }
+        }
+
+        & #ProductsContainer > Div:Last-Child
+        {
+            Padding : 100Px;
+        }
+    }
+
+    & > Div:Nth-Child(3), & > Div:Nth-Child(6)
+    {
+        & > Div
+        {
+            Width : 650Px !Important;
+        }
+    }
+
+    & > Div:Nth-Child(3)
+    {
+        Height     : 500Px;
+        Background : Url(/assets/images/heroImage2.png) Right / Cover No-Repeat;
+
+        & Img
+        {
+            Height : 64Px;
+        }
+    }
+
+    & > Div:Nth-Child(4)
+    {
+
+        & Img
+        {
+            Height : Auto;
+        }
+
+        & > Div:Last-Child
+        {
+            Width : 100%;
+        }
+
+        & .CardItem
+        {
+            Width : 344Px !Important;
+
+            & .SecondaryTextFillColor
+            {
+                min-height : 60px;
+            }
+        }
+    }
+
+    & > Div:Nth-Child(5)
+    {
+        Height                : 450px;
+        Position              : Relative;
+        Padding               : 0 48Px;
+        Display               : Grid;
+        Grid-Template-Columns : 5.5Fr 4.5Fr;
+
+        & Button
+        {
+            Width : 160Px;
+        }
+
+        & > Div
+        {
+            Object-Fit : Cover !Important;
+            Padding    : 0 !Important;
+        }
+
+        & > Div:First-Child
+        {
+            Background : Url(/assets/images/locationImage1.png) Right / Cover No-Repeat;
+
+            & > Div
+            {
+                Position : Relative;
+                Width    : 55%;
+            }
+        }
+
+        & > Div:Last-Child
+        {
+            Height             : 100%;
+            Display            : Grid;
+            Grid-Template-Rows : 6Fr 4Fr;
+
+            & > Div:First-Child
+            {
+                Padding    : 40px !important;
+                overflow   : hidden;
+                Background : Url(/assets/images/locationImage4.png) Right / Cover No-Repeat;
+
+                & > .Layout_Spacing120
+                {
+                    width : 260px;
+                }
+            }
+
+            & > Div:Last-Child
+            {
+                Display               : Grid;
+                Grid-Template-Columns : 1Fr 1Fr;
+
+                & > Div
+                {
+                    padding     : 16px !important;
+                    display     : flex;
+                    align-items : end;
+
+                    section
+                    {
+                        Transition : Transform 300Ms Var(--KoCoreEasingDecelerate_001),
+                        Color 300Ms Var(--KoCoreEasingDecelerate_001);
+                    }
+
+                    &:Hover
+                    {
+                        Opacity : 0.8;
+
+                        p:last-child
+                        {
+                            display : block;
+                        }
+
+                        & section
+                        {
+                            Transform : Translatey(-4Px);
+                        }
+                    }
+
+                    &:Active
+                    {
+                        Opacity : 0.7;
+                    }
+
+                    p:last-child
+                    {
+                        display : none;
+                    }
+                }
+
+                & > Div:First-Child
+                {
+                    background : url(/assets/images/locationImage2.png) left bottom / cover no-repeat;
+                }
+
+                & > Div:Last-Child
+                {
+                    Background : Url(/assets/images/locationImage3.png) left bottom / Cover No-Repeat;
+                }
+            }
+        }
+    }
+
+    & > Div:Nth-Child(6)
+    {
+        Display               : Grid;
+        Grid-Template-Columns : 4Fr 6Fr;
+        Position              : Relative;
+        object-fit            : cover;
+
+        & > Div:last-child
+        {
+            align-items : end;
+
+            & > Div:not(:first-child) .EllipsisIn1Line
+            {
+                margin-top : 10px;
+            }
+
+            .CardItem
+            {
+                Width : 360Px !important;
+            }
+
+            & > Div:first-child
+            {
+                position : relative;
+            }
+
+            & > Div:Last-Child:Empty
+            {
+                Padding : 100Px;
+                Width   : Auto !important;
+                Cursor  : Default;
+            }
+        }
+
+        & > Div:First-Child Img
+        {
+            Height : 32px;
+
+        }
+
+        & > Div
+        {
+            Width : 100% !Important;
+        }
+    }
+}
+
+.CardItem
+{
+    cursor     : pointer;
+    transition : background-color 200ms var(--KoCoreEasingDecelerate_001),
+    border-color 200ms var(--KoCoreEasingDecelerate_001);
+
+    section
+    {
+        transition : transform 300ms var(--KoCoreEasingDecelerate_001);
+    }
+
+    .CardCaptionWrapper
+    {
+        display            : grid;
+        grid-template-rows : 0fr;
+        opacity            : 0;
+        transform          : translateY(4px);
+        transition         : grid-template-rows 300ms var(--KoCoreEasingDecelerate_001),
+        opacity 250ms var(--KoCoreEasingDecelerate_001),
+        transform 300ms var(--KoCoreEasingDecelerate_001);
+
+        p
+        {
+            overflow : hidden;
+            margin   : 0;
+        }
+    }
+
+    &:hover
+    {
+        section
+        {
+            transform : translateY(-2px);
+        }
+
+        .CardCaptionWrapper
+        {
+            grid-template-rows : 1fr;
+            opacity            : 1;
+            transform          : translateY(0);
+            margin-top         : 4px;
+        }
+    }
+
+    &:active
+    {
+        opacity : 0.85;
+    }
+}

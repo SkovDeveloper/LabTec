@@ -1,0 +1,52 @@
+{
+    "Data": [
+        {
+            "Id": "PAC-1001",
+            "Uuid": "a1b2c3d4-e5f6-7890abcd1234",
+            "PatientName": "Carlos Alejandro Mendoza Ruiz",
+            "OriginLaboratory": "Laboratorios Olab"
+        },
+        {
+            "Id": "PAC-1002",
+            "Uuid": "f47ac10b-58cc-4372a5670e02",
+            "PatientName": "Valeria Sofía Castillo Ortega",
+            "OriginLaboratory": "Laboratorios Olab"
+        },
+        {
+            "Id": "PAC-1003",
+            "Uuid": "9c8b7a65-4321-0fedcba98765",
+            "PatientName": "Diego Armando Vargas Soto",
+            "OriginLaboratory": "Farmacias Similares"
+        },
+        {
+            "Id": "PAC-1004",
+            "Uuid": "3e4f5a6b-7c8d-9e0f1a2b3c4d",
+            "PatientName": "Fernanda Guadalupe Ríos Navarro",
+            "OriginLaboratory": "Farmacias Similares"
+        },
+        {
+            "Id": "PAC-1005",
+            "Uuid": "7d8e9f0a-1b2c-3d4e5f6a7b8c",
+            "PatientName": "Javier Eduardo Herrera Domínguez",
+            "OriginLaboratory": "Laboratorios Falcón"
+        },
+        {
+            "Id": "PAC-1006",
+            "Uuid": "2b3c4d5e-6f7a-8b9c0d1e2f3a",
+            "PatientName": "Mariana Lizbeth Paredes Salinas",
+            "OriginLaboratory": "Instituto Mexicano del Seguro Social"
+        },
+        {
+            "Id": "PAC-1007",
+            "Uuid": "8f9e0d1c-2b3a-4f5e6d7c8b9a",
+            "PatientName": "Héctor Manuel Guzmán Torres",
+            "OriginLaboratory": "ISSSTE"
+        },
+        {
+            "Id": "PAC-1008",
+            "Uuid": "5a6b7c8d-9e0f-1a2b3c4d5e6f",
+            "PatientName": "Sofía Montserrat Delgado Chávez",
+            "OriginLaboratory": "Laboratorio de referencia LabTec"
+        }
+    ]
+}

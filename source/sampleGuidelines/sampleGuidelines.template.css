@@ -1,0 +1,149 @@
+@import url(/Styles/exports.css);
+
+.SpecialtyFilterBar
+{
+    /*background-color : magenta;*/
+
+
+    & label
+    {
+        display : flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /*background-color: teal;*/
+        gap: 4px;
+
+        input
+        {
+            z-index: -1;
+            opacity : 0;
+            position : absolute;
+        }
+
+        &::after
+        {
+            content          : '';
+            height           : 4px;
+            border-radius: 8px;
+        }
+
+        &:has(input[type="radio"]:checked)
+        {
+            /*background-color : gold !important;*/
+
+            &::after
+            {
+                content          : '';
+                width            : 36px;
+                height           : 4px;
+                background-color : var(--PrimaryFillColorAccent);
+            }
+        }
+    }
+}
+
+.SpecialtyFilterChip
+{
+    padding : 0 !important;
+    /*border-radius : 999px;*/
+    /*border        : 1px solid rgba(0, 0, 0, 0.08);*/
+    /*transition    : background-color 200ms ease, color 200ms ease;*/
+
+    &.IsSelected
+    {
+        /*background : var(#0f6cbd);*/
+        /*color      : #ffffff;*/
+    }
+}
+
+.SpecialtiesGrid
+{
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(320px, 1fr));
+    gap                   : 16px;
+}
+
+.TubeOrderGrid
+{
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(260px, 1fr));
+    gap                   : 16px;
+}
+
+.Badge
+{
+    min-width : 50px;
+    /*height: 32px;*/
+}
+
+.NeonatalStepsGrid
+{
+    width                 : 100% !important;
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(280px, 1fr));
+    gap                   : 16px;
+}
+
+.NeonatalRejectionsGrid
+{
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(300px, 1fr));
+    gap                   : 16px;
+}
+
+.VideoTutorialsGrid
+{
+    display               : grid;
+    grid-template-columns : repeat(auto-fill, minmax(340px, 1fr));
+    gap                   : 20px;
+}
+
+.VideoThumbnailWrapper
+{
+    position        : relative;
+    height          : 196px;
+    border-radius   : 8px;
+    overflow        : hidden;
+    background      : linear-gradient(135deg, #0b2e59 0%, #1b5fad 100%);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+
+    Img
+    {
+        width      : 100%;
+        height     : 100%;
+        object-fit : cover;
+        opacity    : 0.85;
+        transition : transform 300ms ease, opacity 300ms ease;
+    }
+
+    .PlayBadgeOverlay
+    {
+        position        : absolute;
+        width           : 52px;
+        height          : 52px;
+        border-radius   : 50%;
+        background      : rgba(255, 255, 255, 0.92);
+        display         : flex;
+        align-items     : center;
+        justify-content : center;
+        box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+}
+
+.InteractuableCard:hover .VideoThumbnailWrapper Img
+{
+    transform : scale(1.04);
+    opacity   : 1;
+}
+
+.GuidelineDetailDialog[open]
+{
+    width          : 680px !important;
+    max-width      : 92vw;
+    padding        : 0 !important;
+    display        : flex;
+    flex-direction : column;
+}

@@ -1,0 +1,86 @@
+Button
+{
+    Width               : Auto;
+    Border              : 1Px Solid Transparent;
+    Border-Radius       : 4Px;
+    Padding             : 10Px 16Px !important;
+    Background-Color    : var(--SecondaryFillColorAccent) !important;
+    Border-Bottom-Color : var(--PrimaryFillColorAccent) !important;
+
+    &, & *
+    {
+        Color               : #FFFFFF !important;
+    }
+
+    Display             : Flex;
+    Align-Items         : Center;
+    Justify-Content     : Center;
+    Gap                 : 8Px;
+
+    Transition          : Background 300Ms Ease, Opacity 300Ms Ease !important;
+
+    Svg, Svg Path
+    {
+        Color : CurrentColor !important;
+    }
+
+    &:Hover
+    {
+        Background-Color : var(--PrimaryFillColorAccent) !important;
+    }
+
+    &:Active
+    {
+        Opacity : 0.6 !important;
+    }
+
+    &[disabled]
+    {
+        Opacity        : 0.6 !important;
+        Pointer-Events : None !important;
+    }
+
+    &.SecondaryButton
+    {
+        Background-Color    : var(--PrimaryBackgroundColorBase) !important;
+        Border              : 1Px Solid var(--PrimaryStrokeColorBase) !important;
+        Border-Bottom-Color : var(--PrimaryStrokeColorBase_Controls) !important;
+
+        &, & *
+        {
+            Color               : var(--PrimaryFillColorBase) !important;
+        }
+
+        &:Hover
+        {
+            Background-Color : Rgb(245 245 245 / 0.7) !important;
+        }
+    }
+
+    &.SubtleButton
+    {
+        Border           : None !important;
+        Background-Color : Transparent !important;
+
+        &, & *
+        {
+            Color : var(--PrimaryFillColorBase) !important;
+        }
+
+
+        &[disabled]
+        {
+            Border : 1Px Solid Transparent;
+
+            &, & *
+            {
+                Color : var(--SecondaryStrokeColorBase) !important;
+            }
+        }
+
+        &:Hover
+        {
+            Background-Color : Rgb(245 245 245 / 0.7) !important;
+        }
+    }
+}

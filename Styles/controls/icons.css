@@ -1,0 +1,42 @@
+.IconItem
+{
+    Display     : Flex;
+    Align-Items : Center;
+
+    & > Svg
+    {
+        &.DefaultIconRegular, & Path
+        {
+            --IconSize : 20Px;
+        }
+
+        &.SmallIconRegular, & Path
+        {
+            --IconSize : 14Px;
+        }
+
+        &.BigIconRegular, & Path
+        {
+            --IconSize : 32Px;
+        }
+
+        &, & Path
+        {
+            Line-Height : 0;
+            Margin      : 0;
+            Padding     : 0;
+
+            Font-Size   : var(--IconSize) !important;
+            Width       : var(--IconSize) !important;
+            Height      : var(--IconSize) !important;
+
+            Color       : CurrentColor;
+            Fill        : CurrentColor;
+        }
+    }
+
+    &.IconForText > Svg
+    {
+        Margin-Top : 0.2Em;
+    }
+}

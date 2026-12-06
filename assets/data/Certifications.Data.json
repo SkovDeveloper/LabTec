@@ -1,0 +1,44 @@
+{
+    "Data": [
+        {
+            "Text": "Este registro refleja nuestro compromiso con la excelencia en cada proceso, garantizando un servicio de primer nivel.",
+            "DocumentType": "Registro de Certificación",
+            "Issuer": "American Trust Register",
+            "Certification": "American Trust Register",
+            "Date": "Enero de 2024",
+            "MentionedAreas": 5
+        },
+        {
+            "Text" : null,
+            "DocumentType": "Diploma y Anexo Técnico",
+            "Issuer": "Qualitat",
+            "Certification": "ISO/IEC-17043-2023, NMX-EC-17043-IMNC-2023",
+            "Date": "Julio de 2025",
+            "MentionedAreas": 8
+        },
+        {
+            "Text" : null,
+            "DocumentType": "Diploma",
+            "Issuer": "Pacal",
+            "Certification": null,
+            "Date": "Diciembre de 2025",
+            "MentionedAreas": 6
+        },
+        {
+            "Text" : null,
+            "DocumentType": "Diploma Especial",
+            "Issuer": "Pacal",
+            "Certification": null,
+            "Date": "Diciembre de 2025",
+            "MentionedAreas": 6
+        },
+        {
+            "Text" : null,
+            "DocumentType": "Constancia",
+            "Issuer": "Pacal",
+            "Certification": null,
+            "Date": "Diciembre de 2025",
+            "MentionedAreas": 6
+        }
+    ]
+}

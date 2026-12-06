@@ -1,0 +1,31 @@
+Body, Dialog, .ScrollableElement
+{
+    Overflow : Hidden Scroll;
+
+    &::-Webkit-Scrollbar
+    {
+        Width : 2Px;
+    }
+
+    &::-Webkit-Scrollbar-Track
+    {
+        Background : Transparent;
+    }
+
+    &::-Webkit-Scrollbar-Thumb
+    {
+        Background-Color : var(--SecondaryFillColorBase);
+        Border           : None;
+        Border-Radius    : 20Px;
+    }
+}
+
+.ScrollableElement::-Webkit-Scrollbar-Thumb
+{
+        Background-Color : var(--TertiaryFillColorBase);
+}
+
+.ElementWithScrollBarHidden::-Webkit-Scrollbar
+{
+    Height : 0;
+}
