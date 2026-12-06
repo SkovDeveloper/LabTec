@@ -2,7 +2,7 @@ import { findIcon } from './icon.util.js'
 
 const headerNavigationLinks = [
     { label: 'Catalogo', href: '/source/catalog/catalog.template.html' },
-    { label: 'Certificaciones', href: '../index.html#CertificationsSection' },
+    { label: 'Certificaciones', href: '/index.html#CertificationsSection' },
     { label: 'Cobertura', href: '/source/location/location.template.html' },
     { label: 'Empleo', href: '#', action: 'OpenEmployeeDialog' }
 ]
@@ -10,7 +10,7 @@ const headerNavigationLinks = [
 const footerExploreLinks = [
     { label: 'Oportunidades de empleo', href: '#', action: 'OpenEmployeeDialog' },
     { label: 'Presencia en el país', href: '/source/location/location.template.html' },
-    { label: 'Certificaciones de calidad', href: '../index.html#CertificationsSection' }
+    { label: 'Certificaciones de calidad', href: '/index.html#CertificationsSection' }
 ]
 
 const footerCommunityLinks = [
@@ -68,7 +68,7 @@ export const renderHeaderInAllPages = () =>
     `).join('')
 
     headerElement.innerHTML = `
-        <a class="Layout_OrientationHorizontal Layout_Spacing120" href="/source/Main/Catalog.template.html">
+        <a class="Layout_OrientationHorizontal Layout_Spacing120" href="/index.html">
             <img src="/assets/images/LabTecLogo.png" alt="LabTec Logo"/>
             <p class="PrimaryCaptionText">
                 LabTec <span class="SecondaryTextFillColor">Laboratorio de análisis clínicos</span>
