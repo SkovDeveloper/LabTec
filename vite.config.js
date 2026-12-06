@@ -10,7 +10,6 @@ export default defineConfig({
                 Location: resolve(__dirname, 'Source/Location/Location.Template.html'),
                 SampleGuidelines: resolve(__dirname, 'Source/sampleGuidelines/sampleGuidelines.template.html'),
                 SampleLogistics: resolve(__dirname, 'Source/sampleLogistics/sampleLogistics.template.html'),
-                Tecnology: resolve(__dirname, 'Source/Tecnology/Tecnology.Template.html')
             }
         }
     }

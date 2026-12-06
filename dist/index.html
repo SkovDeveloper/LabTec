@@ -1,0 +1,403 @@
+<!DOCTYPE Html>
+<Html Lang="es">
+<Head>
+    <Meta Charset="UTF-8">
+    <Meta Name="viewport" Content="Width=Device-Width, Initial-Scale=1">
+    <Title>Catálogo</Title>
+
+    <Link Rel="icon" Href="/assets/images/LabTecLogo.png">
+  <script type="module" crossorigin src="/assets/interfaceLoader.util-4QQelWwt.js"></script>
+  <script type="module" crossorigin src="/assets/Locations.Data-PTJ1Cg6v.js"></script>
+  <script type="module" crossorigin src="/assets/pagination.util-D-ckbqW1.js"></script>
+  <script type="module" crossorigin src="/assets/main-Bu9sWXcA.js"></script>
+  <script type="module" crossorigin src="/assets/location.template-Bqk0p9cU.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/Main-C7iv7PVh.css">
+</Head>
+<Body>
+
+<Dialog Id="DeliveryTimesDialog" Class="PatientDialog">
+    <Div Class="ContainerWithStandardPadding CardItem CardItemHeader Layout_Spacing240 Layout_OrientationVertical">
+        <Div Class="Badge BadgeOnElement PrimaryCaptionText SecondaryTextFillColor">
+            Normativa de procesamiento · NOM-007-SSA3-2011
+        </Div>
+
+        <Div Class="Layout_Spacing040 Layout_OrientationVertical">
+            <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalAlignment">
+                <H5>Política y tiempos de entrega de resultados</H5>
+
+                <Button Class="SubtleButton" Id="DismissDeliveryTimesDialog" Type="Button">
+                    <Div Data-Icon="Dismiss" Data-Icon-Size="Default"></Div>
+                </Button>
+            </Div>
+            <P Class="PrimaryTextFillColorAccent">Cómputo de días hábiles, criterio de Día Cero y protocolo de
+                urgencias</P>
+        </Div>
+
+        <P Class="PrimaryBodyText SecondaryTextFillColor">
+            Los tiempos de proceso indicados en nuestro catálogo están considerados estrictamente en días laborales
+            hábiles (excluyendo sábados, domingos y días festivos oficiales).
+        </P>
+    </Div>
+
+    <Div Class="ContainerWithNoTopPadding Layout_OrientationVertical Layout_Spacing240">
+        <Div Class="Layout_OrientationVertical Layout_Spacing120">
+            <Div Class="InfoBar Layout_OrientationVertical Layout_Spacing080">
+                <P Class="PrimaryBodyText SemiboldTextWeight PrimaryTextFillColorAccent">Criterio de Día Cero
+                    (Recepción)</P>
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                    El día en que la muestra es entregada y registrada en las instalaciones de Laboratorio de Referencia
+                    LabTec S.A. de C.V. se considera como <Span Class="SemiboldTextWeight">Día Cero (0)</Span>. El
+                    conteo de días hábiles inicia a partir del día hábil siguiente, factor indispensable para programar
+                    citas médicas.
+                </P>
+            </Div>
+
+            <Div Class="InfoBar InfoBarSuccess Layout_OrientationVertical Layout_Spacing080">
+                <P Class="PrimaryBodyText SemiboldTextWeight">Estudios Urgentes (Reporte en 2.5 horas)</P>
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                    Los estudios urgentes se reportan en un lapso de <Span Class="SemiboldTextWeight">dos horas y media (150 minutos)</Span>
+                    a partir del ingreso de la muestra en el laboratorio. Deben marcarse en la requisición o solicitarse
+                    por teléfono de <Span Class="SemiboldTextWeight">08:00 a 19:00 hrs</Span>. Si la muestra ya entró a
+                    proceso ordinario, no podrá recategorizarse como urgente.
+                </P>
+            </Div>
+        </Div>
+
+        <Div Class="Layout_OrientationVertical Layout_Spacing080">
+            <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalAlignment">
+                <P Class="PrimaryBodyText SecondaryTextFillColor">Horario de solicitud de urgencias</P>
+                <P Class="PrimaryBodyText SemiboldTextWeight">Lunes a Sábado · 08:00 a 19:00 hrs</P>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalAlignment">
+                <P Class="PrimaryBodyText SecondaryTextFillColor">Tiempo de respuesta urgente</P>
+                <P Class="PrimaryBodyText SemiboldTextWeight">2 horas 30 minutos desde recepción</P>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalAlignment">
+                <P Class="PrimaryBodyText SecondaryTextFillColor">Canales de entrega disponibles</P>
+                <P Class="PrimaryBodyText SemiboldTextWeight">Plataforma Modulab 24/7, Correo, WhatsApp o Impreso</P>
+            </Div>
+        </Div>
+
+        <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End">
+            <Button Id="AcknowledgeDeliveryDialog" Class="Width200" Type="Button">
+                <P Class="PrimaryBodyText">Entendido</P>
+            </Button>
+        </Div>
+    </Div>
+</Dialog>
+
+<Dialog id="CertificationInfoDialog" class="CertificationDialog">
+
+    <Button Class="SubtleButton" Id="DismissCertificationDialog" Type="Button">
+        <Div Data-Icon="Dismiss" Data-Icon-Size="Default"></Div>
+    </Button>
+
+    <Div class="ImageContainer">
+        <Img Id="CertificationDialogImage" src="/assets/images/certificate2.png">
+    </Div>
+</Dialog>
+
+<Main Class="RouteTransitionLeft Layout_OrientationVertical Layout_Spacing480">
+
+    <Div Class="HeroSection Layout_OrientationHorizontal Layout_VerticalItemsAlignment_Center">
+        <Div Class="Layout_OrientationVertical Layout_Spacing960">
+            <Div Class="Layout_OrientationVertical Layout_Spacing280">
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">Laboratorio de análisis clínicos LabTec</P>
+                <H4>Estudios de laboratorio para médicos y clínicas</H4>
+
+                <P Class="PrimaryBodyText SecondaryTextFillColor">
+                    Más de 800 pruebas y perfiles, desde endocrinología hasta biología molecular, con tiempos de
+                    entrega desde 1 día hábil y un proceso certificado bajo ISO 9001:2015. Encuentra tu estudio,
+                    sabe qué muestra necesita y cuándo tendrás el resultado.
+                </P>
+            </Div>
+
+            <Div Id="CardWelcomeContainer"
+                 Class="Layout_OrientationHorizontal ElementWithScrollBarHidden Layout_Spacing160">
+
+                <A Href="#CatalogoSuite" Class="Layout_OrientationVertical Layout_Spacing160 CardItem">
+                    <Div Data-Icon="WindowMultiple" Data-Icon-Size="Big"></Div>
+
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <P Class="SemiboldTextWeight PrimaryBodyLarge">Explorar catálogo</P>
+
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Cuatro áreas, más de 800 estudios. Consulta
+                            la muestra, el ayuno y el tiempo de entrega de cada uno.
+                        </P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End"
+                         Data-Icon="Open"
+                         Data-Icon-Size="Default"></Div>
+                </A>
+
+                <A Href="#Proceso" Class="Layout_OrientationVertical Layout_Spacing160 CardItem">
+                    <Div Data-Icon="CompassNorthwest" Data-Icon-Size="Big"></Div>
+
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <P Class="SemiboldTextWeight PrimaryBodyLarge">Conoce el proceso</P>
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">Tres pasos, de la toma de muestra al
+                            reporte. Descubre por qué nuestros resultados son confiables.</P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_HorizontalItemsAlignment_End"
+                         Data-Icon="Open"
+                         Data-Icon-Size="Default"></Div>
+                </A>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Class="MainSectionComponent ContainerWithPaddingForScrolls">
+        <Div Id="CatalogoSuite" Class="Layout_OrientationVertical">
+            <A Href="/source/catalog/catalog.template.html">
+                <H4 Class="Layout_OrientationHorizontal Layout_VerticalItemsAlignment_Center">
+                    Más de 800 pruebas y perfiles, organizados por área
+                    &nbsp;
+                    <Span Class="IconForText" Data-Icon="ChevronRight" Data-Icon-Size="Big"></Span>
+                </H4>
+            </A>
+
+            <Div Class="Layout_OrientationVertical ElementWithScrollBarHidden Layout_HorizontalScroll Layout_Spacing240">
+                <Div Class="ContainerWithStandardPadding_Horizontal Layout_HorizontalItemsAlignment_End IndexUpperGradients Layout_OrientationHorizontal">
+                    <Button Id="CatalogPreviousPage"
+                            Class="SubtleButton"
+                            Type="Button"
+                            Aria-Label="Página anterior">
+                        <Div Data-Icon="ArrowLeft" Data-Icon-Size="Default"></Div>
+                    </Button>
+
+                    <Button Id="CatalogNextPage"
+                            Class="SubtleButton"
+                            Type="Button"
+                            Aria-Label="Página siguiente">
+                        <Div Data-Icon="ArrowRight" Data-Icon-Size="Default"></Div>
+                    </Button>
+                </Div>
+
+                <Div Id="ProductsContainer"
+                     Class="ContainerWithHorizontalScroll Layout_OrientationHorizontal ElementWithScrollBarHidden Layout_Spacing160">
+                </Div>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Class="HeroSection ContainerWithStandardPadding Layout_OrientationHorizontal Layout_VerticalItemsAlignment_Center Layout_HorizontalItemsAlignment_End">
+        <Div Class="Layout_OrientationVertical Layout_Spacing240">
+            <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                <H4>Médicos e instituciones de todo el país deciden con nuestros resultados</H4>
+
+                <P Class="PrimaryBodyText SecondaryTextFillColor">
+                    Cada día procesamos más de cien mil estudios, contribuyendo al trabajo de médicos e instituciones
+                    que necesitan información confiable para orientar sus decisiones. Detrás de cada resultado hay una
+                    persona que espera respuestas y un profesional que confía en la precisión de nuestros análisis. Por
+                    ello, nuestro compromiso va más allá de la rapidez: trabajamos con rigor, tecnología y procesos de
+                    calidad que respaldan cada etapa del análisis clínico.
+                </P>
+            </Div>
+
+            <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                <H6>Instituciones que confían en nosotros</H6>
+                <Div Id="Associations" Class="Layout_OrientationHorizontal Layout_Spacing240"></Div>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Id="Proceso"
+         Class="ContainerWithStandardPadding Layout_OrientationVertical Layout_Spacing480 Layout_VerticalItemsAlignment_Center">
+
+        <H4>De la toma de muestra al resultado</H4>
+
+        <Div Id="ProcessContainer"
+             Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween">
+
+            <A Href="/source/sampleGuidelines/sampleGuidelines.template.html"
+               Class="Layout_OrientationVertical CardItem CardItemWithImage">
+                <Div><Img Src="/assets/images/services1.png"></Div>
+
+                <Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <Div Class="Layout_OrientationVertical Layout_Spacing040">
+                            <P Class="SemiboldTextWeight PrimaryBodyLarge">Toma de muestra</P>
+                            <P Class="PrimaryCaptionText PrimaryTextFillColorAccent">Primer paso</P>
+                        </Div>
+
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Cada estudio indica si requiere ayuno y cómo preparar la muestra.
+                        </P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                        <P Class="PrimaryCaptionText SemiboldTextWeight">Ver estudios especializados</P>
+                        <Div Data-Icon="Open" Data-Icon-Size="Default"></Div>
+                    </Div>
+                </Div>
+            </A>
+
+            <A Href="/source/sampleLogistics/sampleLogistics.template.html"
+               Class="Layout_OrientationVertical CardItem CardItemWithImage">
+                <Div><Img Src="/assets/images/services2.png"></Div>
+
+                <Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <Div Class="Layout_OrientationVertical Layout_Spacing040">
+                            <P Class="SemiboldTextWeight PrimaryBodyLarge">Envío al laboratorio</P>
+                            <P Class="PrimaryCaptionText PrimaryTextFillColorAccent">Segundo paso</P>
+                        </Div>
+
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Cumplir con los lineamientos de transporte una recepción sin contratiempos.
+                        </P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                        <P Class="PrimaryCaptionText SemiboldTextWeight">Ver criterios de aceptación</P>
+                        <Div Data-Icon="Open" Data-Icon-Size="Default"></Div>
+                    </Div>
+                </Div>
+            </A>
+
+            <A Href="#Brands"
+               Class="Layout_OrientationVertical CardItem CardItemWithImage">
+                <Div><Img Src="/assets/images/services3.png"></Div>
+
+                <Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <Div Class="Layout_OrientationVertical Layout_Spacing040">
+                            <P Class="SemiboldTextWeight PrimaryBodyLarge">Análisis</P>
+                            <P Class="PrimaryCaptionText PrimaryTextFillColorAccent">Tercer paso</P>
+                        </Div>
+
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Los resultados se revisan antes de entregarse para garantizar información confiable.
+                        </P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                        <P Class="PrimaryCaptionText SemiboldTextWeight">Conoce nuestra tecnología analítica</P>
+                        <Div Data-Icon="Open" Data-Icon-Size="Default"></Div>
+                    </Div>
+                </Div>
+            </A>
+
+            <Div id="OpenDeliveryDialogButton" Class="Layout_OrientationVertical CardItem CardItemWithImage">
+                <Div><Img Src="/assets/images/services4.png"></Div>
+
+                <Div>
+                    <Div Class="Layout_OrientationVertical Layout_Spacing160">
+                        <Div Class="Layout_OrientationVertical Layout_Spacing040">
+                            <P Class="SemiboldTextWeight PrimaryBodyLarge">Entrega de resultados</P>
+                            <P Class="PrimaryCaptionText PrimaryTextFillColorAccent">Último paso</P>
+                        </Div>
+
+                        <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                            Cada estudio cuenta con un tiempo de entrega definido.
+                        </P>
+                    </Div>
+
+                    <Div Class="Layout_OrientationHorizontal Layout_JustifySpaceBetween Layout_VerticalItemsAlignment_Center">
+                        <P Class="PrimaryCaptionText SemiboldTextWeight">Ver tiempos de entrega</P>
+                        <Div Data-Icon="Open" Data-Icon-Size="Default"></Div>
+                    </Div>
+                </Div>
+            </Div>
+        </Div>
+    </Div>
+
+    <Div Id="Location" Class="Layout_Spacing160">
+
+        <Div Class="CardBorder Layout_OrientationHorizontal Layout_VerticalItemsAlignment_Center">
+            <Div Class="Layout_OrientationVertical ContainerWithStandardPadding Layout_Spacing200">
+                <H4>LabTec en México</H4>
+
+                <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                    Nuestra presencia en 18 estados de la República Mexicana
+                    nos permite acercar nuestros servicios a distintas comunidades,
+                    respaldados por un equipo de más de mil colaboradores.
+                </P>
+
+                <Div>
+                    <Button Class="Button" OnClick="location.href='source/location/location.template.html'">
+                        Ver sucursales
+                    </Button>
+                </Div>
+            </Div>
+        </Div>
+
+        <Div Class="Layout_Spacing160">
+            <Div Id="MainLocation"
+                 Class="CardBorder Layout_OrientationVertical Layout_Spacing240 ContainerWithStandardPadding">
+
+                <Div Class="Layout_OrientationVertical Layout_Spacing120">
+                    <H5>Ciudad de México</H5>
+
+                    <P Class="PrimaryCaptionText SecondaryTextFillColor">
+                        Desde donde coordinamos
+                        operaciones y acercamos nuestros servicios de
+                        análisis clínicos a todo el país.
+                    </P>
+                </Div>
+
+                <Button Id="MainLocationButton" Class="SecondaryButton">
+                    Conoce nuestra sede
+                </Button>
+            </Div>
+
+            <Div Class="Layout_OrientationHorizontal Layout_Spacing160">
+
+                <Div Class="CardItem" Data-Location-Index="0">
+                    <Section>
+                        <P Class="SemiboldTextWeight PrimaryBodyText">Baja California</P>
+                        <div class="CardCaptionWrapper">
+                            <p class="SecondaryTextFillColor PrimaryCaptionText">Faraones, dirección conocida,
+                                centro</p>
+                        </div>
+                    </Section>
+                </Div>
+
+                <Div Class="CardItem" Data-Location-Index="1">
+                    <Section>
+                        <P Class="SemiboldTextWeight PrimaryBodyText">Chihuahua</P>
+                        <div class="CardCaptionWrapper">
+                            <p class="SecondaryTextFillColor PrimaryCaptionText">Faraones, dirección conocida,
+                                centro</p>
+                        </div>
+                    </Section>
+                </Div>
+            </Div>
+        </Div>
+
+    </Div>
+
+    <Div Id="CertificationsSection" Class="ContainerWithPaddingForScrolls Layout_Spacing480">
+        <Div Class="Layout_OrientationVertical Layout_Spacing280">
+
+            <Div class="Layout_OrientationHorizontal Layout_Spacing200">
+                <Img Src="/assets/images/organization1.png">
+                <Img Src="/assets/images/organization2.png">
+                <Img Src="/assets/images/organization3.png">
+            </Div>
+
+            <Div Class="Layout_OrientationVertical Layout_Spacing200">
+                <H4>Con el respaldo de ISO 9001:2015</H4>
+
+                <P Class="PrimaryBodyText SecondaryTextFillColor">
+                    Nuestro sistema de gestión de calidad está respaldado por estándares internacionales. Aplicamos
+                    procesos documentados y controles orientados a la consistencia, la trazabilidad y la mejora
+                    continua, para ofrecer resultados confiables a quienes depositan su confianza en LabTec.
+                </P>
+
+            </Div>
+        </Div>
+
+        <Div id="Certifications"
+             Class="ContainerWithHorizontalScroll Layout_OrientationHorizontal ElementWithScrollBarHidden Layout_Spacing160">
+        </Div>
+    </Div>
+</Main>
+
+</Body>
+</Html>

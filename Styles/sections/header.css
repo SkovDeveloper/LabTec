@@ -25,47 +25,28 @@ Header
         }
     }
 
-    /* background-color : #005ba0;
+    background-color : #005ba0;
 
-     Img
-     {
-         filter : brightness(0) invert(1) !important;
-     }
-
-     p
-     {
-         font-weight : 600 !important;
-         !*background-color: magenta;*!
-
-         & span
-         {
-             !*margin-left: 30px;*!
-             font-weight : 400 !important;
-         }
-     }
-
-     & P, & H1, & H2, & H3, & H4, & H5, & H6, & A, Span
-     {
-         font-size : 18Px !important;
-         color     : #FBFBFB !important;
-     }*/
-}
-
-
-Main
-{
-
-/*    & > Div:Last-Child
+    Img
     {
-        justify-content  : center;
-        gap              : 0px !important;
-        Padding          : 0;
-        Height           : 400Px !Important;
-        Align-Items      : Center;
+        filter : brightness(0) invert(1) !important;
+    }
 
-        Img
+    p
+    {
+        font-weight : 600 !important;
+        /*background-color: magenta;*/
+
+        & span
         {
-            Height : 72Px;
+            /*margin-left: 30px;*/
+            font-weight : 400 !important;
         }
-    }*/
+    }
+
+    & P, & H1, & H2, & H3, & H4, & H5, & H6, & A, Span
+    {
+        font-size : 18Px !important;
+        color     : #FBFBFB !important;
+    }
 }

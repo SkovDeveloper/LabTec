@@ -26,26 +26,29 @@ Footer
     {
         width  : 54px;
         height : 54px;
+        filter : brightness(0) invert(1) !important;
     }
 
-    /*  Background-Color : #1b2329;
-    &, & *{
+    Background-Color : #1b2329;
+
+    &, & *
+    {
         color : #fbfbfb !important;
     }
 
     input, textarea
     {
         background-color : rgb(26 26 26 / 0.42);
-        border-color: #fbfbfb;
+        border-color     : #fbfbfb;
     }
 
     button
     {
-        background-color: #fbfbfb !important;
+        background-color : #fbfbfb !important;
 
         &, & *
         {
-            color: #1a1a1a !important;
+            color : #1a1a1a !important;
         }
-    }*/
+    }
 }

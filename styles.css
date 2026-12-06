@@ -43,8 +43,8 @@ Main
     & > Div:Nth-Child(3)
     {
         Height     : 500Px;
-        Background : Url(/assets/images/heroImage2.png) Right / Cover No-Repeat;
-
+        Background : Url(/assets/images/heroImage2.png) Center / 100% Auto No-Repeat;
+        
         & Img
         {
             Height : 64Px;

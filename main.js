@@ -299,7 +299,7 @@ const showCertificationDialog = (certItem, certIndex) =>
     {
         dialog.classList.remove('ImageHorizontal', 'ImageVertical')
 
-        imageElement.src = `../../assets/images/certificate${ certIndex + 1 }.png`
+        imageElement.src = `/assets/images/certificate${ certIndex + 1 }.png`
         imageElement.alt = certItem.DocumentType
 
         imageElement.onload = () =>
@@ -387,19 +387,19 @@ const initializeCertificationsSection = () =>
     if (!container) return
 
     renderCollection({
-        ContainerId: 'Certifications',
-        Items: certificationsList,
-        CreateItem: createCertificationCard,
-        TrailingItems: [ document.createElement('div') ]
+        containerId: 'Certifications',
+        items: certificationsList,
+        createItem: createCertificationCard,
+        trailingItems: [ document.createElement('div') ]
     })
 
     if (document.getElementById('CertificationsPreviousPage'))
     {
         createScrollPaginator({
-            Container: '#Certifications',
-            PreviousButton: '#CertificationsPreviousPage',
-            NextButton: '#CertificationsNextPage',
-            ItemsPerStep: itemsPerScrollStep
+            container: '#Certifications',
+            previousButton: '#CertificationsPreviousPage',
+            nextButton: '#CertificationsNextPage',
+            itemsPerStep: itemsPerScrollStep
         })
     }
 }
@@ -407,17 +407,17 @@ const initializeCertificationsSection = () =>
 const renderFeaturedStudiesSection = () =>
 {
     renderCollection({
-        ContainerId: 'ProductsContainer',
-        Items: featuredMedicalStudies,
-        CreateItem: (studyItem, studyIndex) => createStudyCard(studyItem, studyIndex),
-        TrailingItems: [ document.createElement('div') ]
+        containerId: 'ProductsContainer',
+        items: featuredMedicalStudies,
+        createItem: (studyItem, studyIndex) => createStudyCard(studyItem, studyIndex),
+        trailingItems: [ document.createElement('div') ]
     })
 
     createScrollPaginator({
-        Container: '#ProductsContainer',
-        PreviousButton: '#CatalogPreviousPage',
-        NextButton: '#CatalogNextPage',
-        ItemsPerStep: itemsPerScrollStep
+        container: '#ProductsContainer',
+        previousButton: '#CatalogPreviousPage',
+        nextButton: '#CatalogNextPage',
+        itemsPerStep: itemsPerScrollStep
     })
 }
 
@@ -432,7 +432,7 @@ const renderPartnerAssociations = () =>
 
         return `
             <a href="${ targetUrl }" target="_blank" rel="noopener noreferrer">
-                <img src="../../assets/images/institutions${ organizationNumber }.svg"
+                <img src="/assets/images/institutions${ organizationNumber }.svg"
                      alt="Organización ${ organizationNumber }"/>
             </a>
         `
@@ -444,10 +444,10 @@ const initializeCatalogPage = () =>
     if (document.getElementById('Associations'))
     {
         createScrollPaginator({
-            Container: '#ProcessContainer',
-            PreviousButton: '#ProcessPreviousPage',
-            NextButton: '#ProcessNextPage',
-            ItemsPerStep: itemsPerScrollStep
+            container: '#ProcessContainer',
+            previousButton: '#ProcessPreviousPage',
+            nextButton: '#ProcessNextPage',
+            itemsPerStep: itemsPerScrollStep
         })
 
         renderFeaturedStudiesSection()

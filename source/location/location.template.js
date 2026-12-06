@@ -1,5 +1,5 @@
-import locationData from '../../assets/data/Locations.Data.json' with { type: 'json' }
-import { renderAllIcons } from '../../Utils/interfaceLoader.util.js'
+import locationData from '/assets/data/Locations.Data.json' with { type: 'json' }
+import { renderAllIcons } from '/Utils/interfaceLoader.util.js'
 
 function formatScheduleTime(time) {
     const hours = Math.floor(time)
