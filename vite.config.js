@@ -5,11 +5,11 @@ export default defineConfig({
     build: {
         rollupOptions: {
             input: {
-                Main: resolve(__dirname, 'index.html'),
-                catalog: resolve(__dirname, 'Source/catalog/catalog.Template.html'),
-                Location: resolve(__dirname, 'Source/Location/Location.Template.html'),
-                SampleGuidelines: resolve(__dirname, 'Source/sampleGuidelines/sampleGuidelines.template.html'),
-                SampleLogistics: resolve(__dirname, 'Source/sampleLogistics/sampleLogistics.template.html'),
+                main: resolve(__dirname, 'index.html'),
+                catalog: resolve(__dirname, 'source/catalog/catalog.template.html'),
+                location: resolve(__dirname, 'source/location/location.template.html'),
+                sampleGuidelines: resolve(__dirname, 'source/sampleGuidelines/sampleGuidelines.template.html'),
+                sampleLogistics: resolve(__dirname, 'source/sampleLogistics/sampleLogistics.template.html')
             }
         }
     }
